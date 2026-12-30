@@ -31,7 +31,7 @@ and 59216 LLM queries across three integration architectures and three
 pathfinding scenarios.
 
 | Archive | Description |
-|---|---:|
+|:---|---|
 | `logs.zip` | Main evaluation of ten LLMs |
 | `logs_envs.zip` | Extended evaluation across three scenarios |
 | `logs_hybrid_and_probes.zip` | Hybrid architecture and additional intention probing experiments |
