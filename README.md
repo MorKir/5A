@@ -1,9 +1,10 @@
+## 5A: A Behavioral Agency Index for Evaluating LLM Integrations in Multi-Agent Pathfinding
+
 This repository contains the source code of the core components of the
 5A framework and the experimental data supporting the research presented
 in the article:
 
-**5A: A Behavioral Agency Index for Evaluating LLM Integrations in
-Multi-Agent Pathfinding**
+**5A: A Behavioral Agency Index for Evaluating LLM Integrations in Multi-Agent Pathfinding**
 
 The 5A framework assesses the behavioral agency of large language model
 (LLM) integrations in pathfinding tasks using five complementary
